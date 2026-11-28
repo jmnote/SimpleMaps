@@ -3,8 +3,8 @@
 namespace SimpleMaps;
 
 use MediaWiki\MediaWikiServices;
-use Parser;
-use PPFrame;
+use MediaWiki\Parser\Parser;
+use MediaWiki\Parser\PPFrame;
 
 class Handler
 {
